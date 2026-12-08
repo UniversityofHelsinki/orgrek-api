@@ -674,7 +674,9 @@
             "nameFi": "Helsingin yliopisto",
             "nameEn": "University of Helsinki",
             "nameSv": "Helsingfors universitet",
-            "parent": null
+            "parent": null,
+            "colour": "0C0C0C",
+            "order": 0
           },
           {
             "uniqueId": "12345678",
@@ -682,7 +684,9 @@
             "nameFi": "Matemaattis-luonnontieteellinen tiedekunta",
             "nameEn": "Faculty of Science",
             "nameSv": "Matematisk-naturvetenskapliga fakulteten",
-            "parent": "77096679"
+            "parent": "77096679",
+            "colour": "005A94",
+            "order": 1
           }
         ]
       },
@@ -1137,6 +1141,14 @@
           },
           "parent": {
             "type": "string",
+            "nullable": true
+          },
+          "colour": {
+            "type": "string",
+            "nullable": true
+          },
+          "order": {
+            "type": "integer",
             "nullable": true
           }
         }
